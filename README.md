@@ -6,7 +6,7 @@
   <a href="https://pavlotrinko.com"><img src="https://img.shields.io/badge/pavlotrinko.com-1f6feb?style=flat-square&logo=googlechrome&logoColor=white" alt="pavlotrinko.com" /></a>
   <a href="https://www.linkedin.com/in/pavlo-trinko-aa4826139/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
   <a href="https://x.com/PollyGlot"><img src="https://img.shields.io/badge/@PollyGlot-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <img src="https://img.shields.io/badge/Open_to_freelance-2ea043?style=flat-square" alt="Open to freelance" />
+  <a href="https://pavlotrinko.com/en/contact/"><img src="https://img.shields.io/badge/Open_to_freelance-Contact_me-2ea043?style=flat-square" alt="Open to freelance: contact me" /></a>
 </p>
 
 I build web, mobile and desktop apps, and the developer tools I need to ship them. Coding agents write most of the code; I own the product decisions and the review.
